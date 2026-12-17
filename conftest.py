@@ -37,7 +37,7 @@ def ensure_screenshot_dir():
     return screenshot_dir
 
 
-@pytest.hookimpl(hookwrapper=True)
+@pytest.hookimpl()
 def pytest_configure(config):
     # Create reports directory if it doesn't exist
     if not hasattr(config, 'workerinput'):  # Only for main process, not workers
